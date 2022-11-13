@@ -4,7 +4,12 @@
 
 ### Conda Notes
 [Conda Cheatsheet][conda]
-* Create a new environment named py35, install Python 3.5
+* Get a list of all my environments, active
+environment is shown with *
+```
+conda env list
+```
+* Create a new environment named py39, install Python 3.9.13
 ```
 conda create --name py39 python=3.9.13
 ```
