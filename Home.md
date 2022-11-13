@@ -17,6 +17,22 @@ LINUX, macOS: source activate py39
 ```
 conda create --clone py39 --name py39-2
 ```
+* List all packages and versions installed in active environment
+```
+conda list
+```
+* List the history of each change to the current environment
+```
+conda list --revisions
+```
+* Restore environment to a previous revision
+```
+conda list --revision 2
+```
+* Save environment to a text file
+```
+conda list --explicit > bio-env.txt
+```
 * Delete and environment and everything in it.
 ```
 conda env remove --name py39
