@@ -6,20 +6,20 @@
 [Conda Cheatsheet][conda]
 * Create a new environment named py35, install Python 3.5
 ```
-conda create --name py35 python=3.5
+conda create --name py39 python=3.9.13
 ```
 * Activate the new environment to use it
 ```
-WINDOWS: activate py35
-LINUX, macOS: source activate py35
+WINDOWS: activate py39
+LINUX, macOS: source activate py39
 ```
 * Make and exact copy of an environment
 ```
-conda create --clone py35 --name py35-2
+conda create --clone py39 --name py39-2
 ```
 * Delete and environment and everything in it.
 ```
-conda env remove --name bio-env
+conda env remove --name py39
 ```
 * Install a new package (Jupyter Notebook)
 in the active environment
