@@ -32,7 +32,7 @@ conda list --revisions
 ```
 * Restore environment to a previous revision
 ```
-conda list --revision 2
+conda  install --revision 2
 ```
 * Save environment to a text file
 ```
