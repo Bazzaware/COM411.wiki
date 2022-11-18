@@ -47,6 +47,10 @@ in the active environment
 ```
 conda install jupyter
 ```
+* Install a package to a named environment
+```
+conda install --name bio-env toolz
+```
 
 [markdown]:"https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
-[conda]:"https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf"
+[conda] : "https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf"
