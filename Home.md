@@ -18,11 +18,10 @@ Currently available shells are:
   - tcsh
   - xonsh
   - zsh
-[markdown]: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 [List of conda commands][conda]
 
 
 
 [home]: /Home.md
-[markdown]: https:/github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
-[conda]: /Documents/conda.md
+[markdown]: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+[conda]: https://github.com/Bazzaware/COM411/wiki/conda
