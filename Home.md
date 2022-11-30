@@ -1,7 +1,7 @@
 [Home][home]
 # Wiki for COM411 Documents
 ## Notes for installing and  using Conda and MiniConda
-[Markdown Cheatsheet][markdown]
+[Markdown Cheat Sheet](https:/github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ## Command line for Conda and MiniConda
 ### Setting up the environment for use on Windows OS.
