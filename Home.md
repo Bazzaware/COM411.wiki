@@ -1,7 +1,7 @@
 [Home][home]
 # Wiki for COM411 Documents
 ## Notes for installing and  using Conda and MiniConda
-[Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+[Markdown Cheat Sheet][markdown]
 
 ## Command line for Conda and MiniConda
 ### Setting up the environment for use on Windows OS.
@@ -18,7 +18,7 @@ Currently available shells are:
   - tcsh
   - xonsh
   - zsh
-
+[markdown]: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 [List of conda commands][conda]
 
 
